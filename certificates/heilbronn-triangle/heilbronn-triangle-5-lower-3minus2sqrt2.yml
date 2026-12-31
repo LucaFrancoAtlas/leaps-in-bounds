@@ -1,0 +1,21 @@
+constant: heilbronn-triangle-5
+bound: lower
+value: '3-2\sqrt{2}'
+kind: witness
+witness:
+  format: points
+  data: |
+    1, 0
+    \sqrt{2}-1, 2-\sqrt{2}
+    0, 0
+    0, 2-\sqrt{2}
+    \sqrt{2}-1, 3-2\sqrt{2}
+submitted_by: LucaFrancoAtlas
+date: 2026-12-31
+source: peng-1989
+notes: >-
+  Exact endpoint configuration from https://math.tejstead.com/heilbronn/triangle/5/,
+  corresponding to heilbronn-triangle-5-lower-0p1715728752. OpenAI Codex,
+  an AI agent, recognized the coordinates in Q(sqrt(2)) and set the fourth
+  point's x coordinate to zero. The least area divided by the area of the
+  containing triangle is exactly 3 - 2 sqrt(2).

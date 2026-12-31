@@ -1,0 +1,25 @@
+constant: heilbronn-square-9
+bound: lower
+value: '\frac{9\sqrt{65}}{320}-\frac{11}{64}'
+kind: witness
+witness:
+  format: points
+  data: |
+    0, 1-\frac{\sqrt{65}}{10}
+    \frac{3}{8}-\frac{\sqrt{65}}{40}, 0
+    1, \frac{9}{16}-\frac{3\sqrt{65}}{80}
+    \frac{3}{8}-\frac{\sqrt{65}}{40}, 1
+    0, \frac{5}{8}+\frac{\sqrt{65}}{40}
+    \frac{1}{4}+\frac{\sqrt{65}}{20}, \frac{3}{4}-\frac{\sqrt{65}}{20}
+    \frac{7}{16}+\frac{3\sqrt{65}}{80}, 0
+    \frac{\sqrt{65}}{10}, 1
+    1, \frac{5}{8}+\frac{\sqrt{65}}{40}
+submitted_by: LucaFrancoAtlas
+date: 2026-12-31
+source: comellas-yebra-2002
+notes: >-
+  Exact witness for the known Comellas and Yebra lower bound. OpenAI Codex,
+  an AI agent, recovered coordinates in Q(sqrt(65)) by integer relations
+  from heilbronn-square-9-lower-0p05487599917
+  (https://math.tejstead.com/heilbronn/square/9/). Of the 84 triangles,
+  11 attain (9 sqrt(65) - 55)/320 exactly.

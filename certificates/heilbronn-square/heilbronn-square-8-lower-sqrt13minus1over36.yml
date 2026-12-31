@@ -1,0 +1,24 @@
+constant: heilbronn-square-8
+bound: lower
+value: '\frac{\sqrt{13}}{36}-\frac{1}{36}'
+kind: witness
+witness:
+  format: points
+  data: |
+    0, 0
+    \frac{1}{6}+\frac{\sqrt{13}}{6}, 0
+    1, \frac{7}{18}-\frac{\sqrt{13}}{18}
+    1, 1
+    0, \frac{11}{18}+\frac{\sqrt{13}}{18}
+    \frac{5}{6}-\frac{\sqrt{13}}{6}, 1
+    \frac{5}{6}-\frac{\sqrt{13}}{6}, \frac{7}{9}-\frac{\sqrt{13}}{9}
+    \frac{1}{6}+\frac{\sqrt{13}}{6}, \frac{2}{9}+\frac{\sqrt{13}}{9}
+submitted_by: LucaFrancoAtlas
+date: 2026-12-31
+source: comellas-yebra-2002
+notes: >-
+  Comellas and Yebra's configuration in heilbronn-square-8-lower-0p07237642431
+  (https://math.tejstead.com/heilbronn/square/8/). OpenAI Codex, an AI agent,
+  used integer relations on the decimal coordinates to recover (1+sqrt(13))/6
+  and (7-sqrt(13))/18, then used half-turn symmetry. Of the 56 triangles,
+  12 attain the known lower bound exactly.
